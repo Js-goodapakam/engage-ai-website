@@ -3,5 +3,6 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/project-friday/",
+  // This site is served from the domain root, not /project-friday/.
+  base: "/",
 });
