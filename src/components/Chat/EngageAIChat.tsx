@@ -519,10 +519,10 @@ export default function EngageAIChat() {
       setOpen(true);
     };
 
-    window.addEventListener("engageAI:open-chat", openEngageAIChat);
+    window.addEventListener("engage-ai:open-chat", openEngageAIChat);
 
     return () => {
-      window.removeEventListener("engageAI:open-chat", openEngageAIChat);
+      window.removeEventListener("engage-ai:open-chat", openEngageAIChat);
     };
   }, []);
 
