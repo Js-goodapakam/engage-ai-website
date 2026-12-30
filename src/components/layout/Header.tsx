@@ -276,8 +276,11 @@ const pillShadow = useTransform(
               className="flex shrink-0 items-center"
               aria-label="Engage AI Home"
             >
-              <span className="rounded-lg bg-[#071a33] px-3 py-2 text-[18px] font-bold tracking-[-0.04em] text-white sm:text-[19px]">
-                Engage <span className="text-[#22c1ff]">AI</span>
+              <span className="flex items-center gap-2.5">
+                <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#071a33] p-1.5">
+                  <img src="/engage-ai-mark.svg" alt="" className="h-full w-full object-contain" />
+                </span>
+                <span className="text-[18px] font-bold tracking-[-0.04em] text-[#071a33] sm:text-[19px]">Engage <span className="text-[#078bd3]">AI</span></span>
               </span>
             </Link>
 
