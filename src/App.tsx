@@ -97,7 +97,7 @@ export default function App() {
       <Header />
       <AnimatedRoutes />
       <Footer />
-      <FridayChat />
+      <EngageAIChat />
     </BrowserRouter>
   );
 }
