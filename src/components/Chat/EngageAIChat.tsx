@@ -28,7 +28,7 @@ type Response = {
 const RESPONSES: Record<string, Response> = {
   engageAI: {
     text:
-      "I'm Engage AI — the business technology assistant for Engage AI. We bring CRM, business automation, customer communication, AI and digital transformation together to help businesses work smarter, move faster and stay connected.",
+      "I'm the Engage AI assistant from Engagehubs Technologies Private Limited. I can help you explore CRM, business automation, customer communication, AI and digital transformation.",
     suggestions: ["What can Engage AI do?", "CRM Solutions", "Automation"],
   },
 
@@ -217,11 +217,11 @@ function getResponse(input: string): Response {
   const value = input.toLowerCase().trim();
 
   if (
-    value.includes("tell me about engageAI") ||
-    value.includes("what is engageAI") ||
+    value.includes("tell me about engage ai") ||
+    value.includes("what is engage ai") ||
     value.includes("who are you") ||
-    value.includes("what can engageAI do") ||
-    value.includes("about engageAI")
+    value.includes("what can engage ai do") ||
+    value.includes("about engage ai")
   ) {
     return RESPONSES.engageAI;
   }
@@ -493,7 +493,7 @@ export default function EngageAIChat() {
     {
       id: 1,
       from: "engageAI",
-      text: "Hi, I'm Engage AI! 👋",
+      text: "Hi, I'm the Engage AI assistant! 👋",
       suggestions: [
         "Tell me about Engage AI",
         "CRM Solutions",
@@ -575,7 +575,7 @@ export default function EngageAIChat() {
       {
         id: Date.now(),
         from: "engageAI",
-        text: "Hi, I'm Engage AI! 👋",
+        text: "Hi, I'm the Engage AI assistant! 👋",
         suggestions: [
           "Tell me about Engage AI",
           "CRM Solutions",
