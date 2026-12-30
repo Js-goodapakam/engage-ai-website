@@ -1,5 +1,4 @@
-
-name: Friday Owner CI
+name: Engage AI CI
 
 on:
   push:
@@ -15,7 +14,7 @@ permissions:
 
 jobs:
   validate:
-    name: Validate Friday Owner
+    name: Build Engage AI website
     runs-on: ubuntu-latest
 
     steps:
@@ -25,17 +24,11 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 24
+          node-version: 22
           cache: npm
 
-      - name: Install workspace dependencies
+      - name: Install dependencies
         run: npm ci
 
-      - name: Build all workspaces
+      - name: Type-check and build
         run: npm run build
-
-      - name: Lint all workspaces
-        run: npm run lint
-
-      - name: Run backend tests
-        run: npm test

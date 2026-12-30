@@ -6,7 +6,7 @@ const SOLUTIONS = [
   { label: "CRM", href: "/crm" },
   { label: "Automation", href: "/automation" },
   { label: "Communication", href: "/communication" },
-  { label: "AI Solutions", href: "/friday-ai" },
+  { label: "AI Solutions", href: "/ai-solutions" },
   { label: "Digital Transformation", href: "/digital-transformation" },
 ];
 
@@ -14,7 +14,7 @@ const SERVICES = [
   { label: "CRM & Business Systems", href: "/crm" },
   { label: "Workflow Automation", href: "/automation" },
   { label: "Business Communication", href: "/communication" },
-  { label: "AI Automation", href: "/friday-ai" },
+  { label: "AI Automation", href: "/ai-solutions" },
   { label: "System Integration", href: "/digital-transformation" },
 ];
 

@@ -46,7 +46,7 @@ const NAV: NavEntry[] = [
           { label: "CRM & Customer Management", href: "/crm" },
           { label: "Business Automation", href: "/automation" },
           { label: "Customer Communication", href: "/communication" },
-          { label: "AI-Powered Business", href: "/friday-ai" },
+          { label: "AI-Powered Business", href: "/ai-solutions" },
           { label: "Digital Transformation", href: "/digital-transformation" },
         ],
       },
@@ -60,7 +60,7 @@ const NAV: NavEntry[] = [
         items: [
           { label: "Automation", href: "/automation" },
           { label: "Communication", href: "/communication" },
-          { label: "Engage AI", href: "/friday-ai" },
+          { label: "Engage AI", href: "/ai-solutions" },
         ],
       },
       {

@@ -196,9 +196,9 @@ const PrivacyPolicy = () => {
         <p className="mt-4 text-[15px] leading-7 text-[#52657f] sm:text-base">
           <strong>Engagehubs Technologies Private Limited</strong>
           <br />
-          Email: privacy@fridaycore.com
+          Email: hello@engageai.co.in
           <br />
-          Website: fridaycore.com
+          Website: engageai.co.in
           <br />
           Registered Office: India
         </p>

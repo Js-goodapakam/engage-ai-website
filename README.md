@@ -1,120 +1,67 @@
-# Friday AI — Business Technology Website
+# Engage AI — Business Technology Website
 
-**Smart Solutions. Faster Growth. That's Friday AI.**
+**Smart Solutions. Stronger Businesses.**
 
-Friday connects your CRM, automation, communication, and AI into one system — so your business runs like it has a second brain. This repository contains the marketing website for Friday AI, showcasing the platform's solutions, services, and industry use cases.
+Engage AI brings CRM, business automation, customer communication, AI and digital services together to help businesses work smarter and grow with confidence.
 
-🔗 **Live site:** [Project Friday](https://js-goodapakam.github.io/project-friday/)
+**Company:** Engagehubs Technologies Private Limited  
+**Brand:** Engage AI  
+**Website:** https://engageai.co.in  
+**Repository:** https://github.com/Js-goodapakam/engage-ai-website
 
----
+## Features
 
-## ✨ Features
+- Responsive marketing website and navigation
+- Solution pages for CRM, automation, communication, AI and digital transformation
+- Digital services covering branding, website development and SEO
+- Industry and company information pages
+- Contact form with Formspree submission
+- Engage AI website assistant with guided, predefined responses
+- Privacy policy and terms pages
 
-- **Modern, responsive landing page** with a hero section highlighting Friday AI's core value proposition
-- **Interactive feature highlights** — CRM, Automation, Transformation, Communication, SEO, and AI Intelligence
-- **Multi-section navigation** — Home, Solutions, Services, Industries, About Us, Contact Us
-- **Multilingual support toggle** (language selector in header)
-- **Call-to-action driven design** — "Let's Talk" and "Explore Friday" conversion points
-- **Clean, gradient-accented UI** built for clarity and trust
+## Technology
 
----
+- React 18 and TypeScript
+- Vite 5
+- Tailwind CSS
+- React Router
+- Framer Motion
+- Cloudflare Pages-compatible static build
 
-## 🛠️ Tech Stack
+## Local development
 
-- **Framework:** React 18 + TypeScript
-- **Build Tool:** Vite 5
-- **Styling:** Tailwind CSS
-- **Routing:** React Router DOM
-- **Animations:** Framer Motion
-- **Deployment:** GitHub Pages (via GitHub Actions)
-
----
-
-## 📁 Project Structure
-
-```
-project-friday-website/
-├── .github/
-│   └── workflows/        # CI/CD — GitHub Pages deployment
-├── src/
-│   ├── components/       # Reusable UI components (Navbar, Hero, Footer, etc.)
-│   ├── assets/           # Images, icons, and static assets
-│   ├── pages/            # Page-level components/routes
-│   └── App.tsx
-├── index.html
-├── tailwind.config.js
-├── postcss.config.js
-├── tsconfig.json
-├── vite.config.ts
-├── package.json
-└── README.md
-```
-
----
-
-## 🚀 Getting Started
-
-### Prerequisites
-- Node.js (v18+ recommended)
-- npm or yarn
-
-### Installation
+Requirements: Node.js 20 or later and npm.
 
 ```bash
-# Clone the repository
-git clone https://github.com/Js-goodapakam/project-friday-website.git
-
-# Navigate into the project
-cd project-friday-website
-
-# Install dependencies
-npm install
-
-# Start the development server
+git clone https://github.com/Js-goodapakam/engage-ai-website.git
+cd engage-ai-website
+npm ci
 npm run dev
 ```
 
-The site will be available at `http://localhost:5173` (or your configured port).
-
-### Build for Production
+## Production build
 
 ```bash
 npm run build
+npm run preview
 ```
 
-### Deployment
+The production output is generated in `dist/`.
 
-Deployment to GitHub Pages is automated via the workflow in `.github/workflows/` — pushing to `main` triggers a build and publish.
+## Cloudflare Pages
 
----
+The repository includes a Wrangler configuration for serving the `dist` directory as a single-page application.
 
-## 🎨 Design
+For a Cloudflare Pages Git integration, use:
 
-The site follows a clean, tech-forward visual identity:
-- **Primary accent:** Blue gradient (`#0B1F3A → #2563EB → #06B6D4`)
-- **Typography:** Bold, modern sans-serif headings with soft gray body text
-- **Tone:** Professional, approachable, and innovation-driven
+- **Production branch:** `main`
+- **Build command:** `npm run build`
+- **Build output directory:** `dist`
 
----
+The GitHub Actions workflow validates pull requests and pushes by installing dependencies and running the production build. It does not itself deploy to Cloudflare.
 
-## 🤝 Contributing
+## Company
 
-Contributions are welcome! To contribute:
+Engage AI is the brand of **Engagehubs Technologies Private Limited**.
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/your-feature`)
-3. Commit your changes (`git commit -m 'Add some feature'`)
-4. Push to the branch (`git push origin feature/your-feature`)
-5. Open a Pull Request
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
-
----
-
-## 📬 Contact
-
-For business inquiries, reach out via the **Contact Us** section on the live site or call **+91 99999 99999**.
+For general enquiries: [hello@engageai.co.in](mailto:hello@engageai.co.in)

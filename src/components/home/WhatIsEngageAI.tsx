@@ -41,7 +41,7 @@ const pillarVariants = {
   },
 };
 
-export default function WhatIsFriday() {
+export default function WhatIsEngageAI() {
   const [activeAction, setActiveAction] =
     useState<PillarAction | null>(null);
 

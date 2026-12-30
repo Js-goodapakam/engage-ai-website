@@ -3,7 +3,7 @@ import { AnimatePresence, motion } from "framer-motion";
 
 import Header from "./components/layout/Header";
 import Footer from "./components/layout/Footer";
-import FridayChat from "./components/Chat/FridayChat";
+import EngageAIChat from "./components/Chat/EngageAIChat";
 import ScrollToTop from "./components/ScrollToTop";
 
 import Home from "./pages/Home";
@@ -47,7 +47,7 @@ function AnimatedRoutes() {
           <Route path="/crm" element={<CRM />} />
           <Route path="/automation" element={<Automation />} />
           <Route path="/communication" element={<Communication />} />
-          <Route path="/friday-ai" element={<AI />} />
+          <Route path="/ai-solutions" element={<AI />} />
           <Route
             path="/digital-transformation"
             element={<Transformation />}

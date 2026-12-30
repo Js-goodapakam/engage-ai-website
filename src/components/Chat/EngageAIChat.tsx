@@ -4,13 +4,13 @@ import aiBot from "../../assets/AI Bot.png";
 
 type Message = {
   id: number;
-  from: "friday" | "user";
+  from: "engageAI" | "user";
   text: string;
   suggestions?: string[];
 };
 
 const QUICK_ACTIONS = [
-  "Tell me about Friday",
+  "Tell me about Engage AI",
   "CRM Solutions",
   "Automation",
   "Communication",
@@ -26,10 +26,10 @@ type Response = {
 };
 
 const RESPONSES: Record<string, Response> = {
-  friday: {
+  engageAI: {
     text:
-      "I'm Friday — the business technology assistant for Friday. We bring CRM, business automation, customer communication, AI and digital transformation together to help businesses work smarter, move faster and stay connected.",
-    suggestions: ["What can Friday do?", "CRM Solutions", "Automation"],
+      "I'm Engage AI — the business technology assistant for Engage AI. We bring CRM, business automation, customer communication, AI and digital transformation together to help businesses work smarter, move faster and stay connected.",
+    suggestions: ["What can Engage AI do?", "CRM Solutions", "Automation"],
   },
 
   crm: {
@@ -130,7 +130,7 @@ const RESPONSES: Record<string, Response> = {
 
   transformation: {
     text:
-      "Digital Transformation is about connecting people, processes and technology into a more scalable operating model. Friday can combine CRM, automation, communication, AI and digital services around your business goals.",
+      "Digital Transformation is about connecting people, processes and technology into a more scalable operating model. Engage AI can combine CRM, automation, communication, AI and digital services around your business goals.",
     suggestions: ["CRM Solutions", "Automation", "AI Solutions"],
   },
 
@@ -172,26 +172,26 @@ const RESPONSES: Record<string, Response> = {
 
   industries: {
     text:
-      "Friday's solutions can be adapted for industries including Healthcare, Education, Financial Services, Real Estate, Technology and Professional Services. The implementation is designed around the industry's process, customer journey and operational requirements.",
+      "Engage AI's solutions can be adapted for industries including Healthcare, Education, Financial Services, Real Estate, Technology and Professional Services. The implementation is designed around the industry's process, customer journey and operational requirements.",
     suggestions: ["Healthcare", "Financial Services", "Talk to us"],
   },
 
   healthcare: {
     text:
-      "For Healthcare businesses, Friday can help explore CRM, communication, workflow automation, digital presence and AI use cases around customer or patient journeys. The exact solution depends on the organization's process and compliance requirements.",
+      "For Healthcare businesses, Engage AI can help explore CRM, communication, workflow automation, digital presence and AI use cases around customer or patient journeys. The exact solution depends on the organization's process and compliance requirements.",
     suggestions: ["CRM Solutions", "Automation", "Communication"],
   },
 
   financial: {
     text:
-      "For Financial Services businesses, Friday can help explore CRM, customer communication, workflow automation, integrations and AI-enabled processes. Any regulated or compliance-sensitive implementation needs to be assessed for the specific use case.",
+      "For Financial Services businesses, Engage AI can help explore CRM, customer communication, workflow automation, integrations and AI-enabled processes. Any regulated or compliance-sensitive implementation needs to be assessed for the specific use case.",
     suggestions: ["CRM Solutions", "Automation", "AI Solutions"],
   },
 
   pricing: {
     text:
       "Pricing depends on the product, scope, number of users or channels, integrations, implementation requirements and other project-specific factors. I don't want to give you an incorrect price. Share your requirement and our team will review it and get back to you.",
-    suggestions: ["Tell me about Friday", "What do you need?", "Talk to us"],
+    suggestions: ["Tell me about Engage AI", "What do you need?", "Talk to us"],
   },
 
   demo: {
@@ -202,14 +202,14 @@ const RESPONSES: Record<string, Response> = {
 
   contact: {
     text:
-      "Absolutely! 👋 Tell me what you're looking to build, improve or automate. I'll help identify the closest Friday solution. If your question needs a product-specific, commercial or technical answer that I don't have, our team will reach out shortly.",
+      "Absolutely! 👋 Tell me what you're looking to build, improve or automate. I'll help identify the closest Engage AI solution. If your question needs a product-specific, commercial or technical answer that I don't have, our team will reach out shortly.",
     suggestions: ["I need CRM", "I need Automation", "I want to talk to the team"],
   },
 
   fallback: {
     text:
       "I don't have a reliable answer for that question yet. I don't want to guess and give you incorrect information. Please share your requirement, and our team will reach out shortly.",
-    suggestions: ["Tell me about Friday", "CRM Solutions", "Talk to us"],
+    suggestions: ["Tell me about Engage AI", "CRM Solutions", "Talk to us"],
   },
 };
 
@@ -217,13 +217,13 @@ function getResponse(input: string): Response {
   const value = input.toLowerCase().trim();
 
   if (
-    value.includes("tell me about friday") ||
-    value.includes("what is friday") ||
+    value.includes("tell me about engageAI") ||
+    value.includes("what is engageAI") ||
     value.includes("who are you") ||
-    value.includes("what can friday do") ||
-    value.includes("about friday")
+    value.includes("what can engageAI do") ||
+    value.includes("about engageAI")
   ) {
-    return RESPONSES.friday;
+    return RESPONSES.engageAI;
   }
 
   if (
@@ -484,7 +484,7 @@ function getResponse(input: string): Response {
   return RESPONSES.fallback;
 }
 
-export default function FridayChat() {
+export default function EngageAIChat() {
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState("");
   const [isTyping, setIsTyping] = useState(false);
@@ -492,10 +492,10 @@ export default function FridayChat() {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: 1,
-      from: "friday",
-      text: "Hi, I'm Friday! 👋",
+      from: "engageAI",
+      text: "Hi, I'm Engage AI! 👋",
       suggestions: [
-        "Tell me about Friday",
+        "Tell me about Engage AI",
         "CRM Solutions",
         "Telephony Products",
         "Automation",
@@ -503,7 +503,7 @@ export default function FridayChat() {
     },
     {
       id: 2,
-      from: "friday",
+      from: "engageAI",
       text: "How can I help you today?",
       suggestions: [
         "Communication",
@@ -513,16 +513,16 @@ export default function FridayChat() {
     },
   ]);
 
-  // Allow the large Friday Bot in the Hero section to open this same chat.
+  // Allow the large Engage AI Bot in the Hero section to open this same chat.
   useEffect(() => {
-    const openFridayChat = () => {
+    const openEngageAIChat = () => {
       setOpen(true);
     };
 
-    window.addEventListener("friday:open-chat", openFridayChat);
+    window.addEventListener("engageAI:open-chat", openEngageAIChat);
 
     return () => {
-      window.removeEventListener("friday:open-chat", openFridayChat);
+      window.removeEventListener("engageAI:open-chat", openEngageAIChat);
     };
   }, []);
 
@@ -547,7 +547,7 @@ export default function FridayChat() {
         ...current,
         {
           id: Date.now() + 1,
-          from: "friday",
+          from: "engageAI",
           text: response.text,
           suggestions: response.suggestions,
         },
@@ -574,10 +574,10 @@ export default function FridayChat() {
     setMessages([
       {
         id: Date.now(),
-        from: "friday",
-        text: "Hi, I'm Friday! 👋",
+        from: "engageAI",
+        text: "Hi, I'm Engage AI! 👋",
         suggestions: [
-          "Tell me about Friday",
+          "Tell me about Engage AI",
           "CRM Solutions",
           "Telephony Products",
           "Automation",
@@ -585,7 +585,7 @@ export default function FridayChat() {
       },
       {
         id: Date.now() + 1,
-        from: "friday",
+        from: "engageAI",
         text: "How can I help you today?",
         suggestions: [
           "Communication",
@@ -612,13 +612,13 @@ export default function FridayChat() {
               <div className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-full bg-white shadow-sm">
                 <img
                   src={aiBot}
-                  alt="Friday AI"
+                  alt="Engage AI"
                   className="h-9 w-9 object-contain"
                 />
               </div>
 
               <div className="min-w-0 flex-1">
-                <div className="text-[14px] font-semibold">Friday AI</div>
+                <div className="text-[14px] font-semibold">Engage AI</div>
                 <div className="flex items-center gap-1.5 text-[11px] text-white/80">
                   <span className="h-1.5 w-1.5 rounded-full bg-[#79e6b0]" />
                   Online • Ready to help
@@ -628,7 +628,7 @@ export default function FridayChat() {
               <button
                 type="button"
                 onClick={() => setOpen(false)}
-                aria-label="Close Friday chat"
+                aria-label="Close Engage AI chat"
                 className="flex h-8 w-8 items-center justify-center rounded-full text-xl text-white/80 transition-all hover:bg-white/15 hover:text-white"
               >
                 ×
@@ -638,7 +638,7 @@ export default function FridayChat() {
             {/* Messages */}
             <div className="min-h-0 flex-1 overflow-y-auto overflow-x-hidden overscroll-contain bg-[#f8fbfe] px-3.5 py-4 sm:px-4">
               <div className="mb-4 text-center text-[10px] font-medium uppercase tracking-[0.12em] text-ink/35">
-                Friday AI Assistant
+                Engage AI Assistant
               </div>
 
               <div className="space-y-3">
@@ -665,7 +665,7 @@ export default function FridayChat() {
                     </motion.div>
 
                     {/* Context-aware follow-up suggestions */}
-                    {message.from === "friday" &&
+                    {message.from === "engageAI" &&
                       message.suggestions &&
                       message.suggestions.length > 0 && (
                         <motion.div
@@ -735,7 +735,7 @@ export default function FridayChat() {
               <input
                 value={input}
                 onChange={(event) => setInput(event.target.value)}
-                placeholder="Ask Friday anything..."
+                placeholder="Ask Engage AI anything..."
                 className="min-w-0 flex-1 rounded-full bg-[#f4f7fa] px-4 py-2.5 text-[12px] text-ink outline-none placeholder:text-ink/35 focus:ring-2 focus:ring-[#078bd3]/15"
               />
 
@@ -767,7 +767,7 @@ export default function FridayChat() {
       <motion.button
         type="button"
         onClick={() => setOpen((current) => !current)}
-        aria-label={open ? "Close Friday AI chat" : "Open Friday AI chat"}
+        aria-label={open ? "Close Engage AI chat" : "Open Engage AI chat"}
         whileHover={{ scale: 1.06 }}
         whileTap={{ scale: 0.95 }}
         className="fixed bottom-4 right-3 z-[101] flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-[#0A3D91] via-[#126FD1] to-[#078bd3] shadow-[0_12px_35px_-10px_rgba(10,61,145,0.65)] ring-4 ring-white/80 sm:bottom-5 sm:right-5"
@@ -796,7 +796,7 @@ export default function FridayChat() {
             transition={{ delay: 0.8, duration: 0.25 }}
             className="pointer-events-none fixed bottom-[25px] right-[80px] z-[99] hidden rounded-full border border-ink/[0.07] bg-white px-3.5 py-2 text-[11px] font-medium text-ink shadow-[0_8px_25px_-10px_rgba(11,28,51,0.3)] sm:block"
           >
-            Hi, I'm Friday! 👋
+            Hi, I'm Engage AI! 👋
           </motion.div>
         )}
       </AnimatePresence>

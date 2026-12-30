@@ -7,7 +7,7 @@ const TermsAndConditions = () => {
           <div className="relative">
             <div className="mb-4 flex items-center gap-3">
               <span className="h-1 w-10 rounded-full bg-[#0a84ff]" />
-              <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#078bd3]">Friday • Legal</span>
+              <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#078bd3]">Engage AI • Legal</span>
             </div>
             <h1 className="text-4xl font-semibold tracking-[-0.03em] text-[#0b2748] sm:text-5xl">Terms & Conditions</h1>
             <p className="mt-4 inline-flex rounded-full border border-[#d9ebf8] bg-[#f5faff] px-4 py-2 text-sm font-medium text-[#52657f]">
@@ -36,7 +36,7 @@ const TermsAndConditions = () => {
           use our Services.
         </p>
 
-        <h2 className="mt-10 border-l-[3px] border-[#0a84ff] pl-4 text-xl font-semibold tracking-[-0.01em] text-[#0b2748] sm:text-2xl">1. About Friday</h2>
+        <h2 className="mt-10 border-l-[3px] border-[#0a84ff] pl-4 text-xl font-semibold tracking-[-0.01em] text-[#0b2748] sm:text-2xl">1. About Engage AI</h2>
 
         <p className="mt-4 text-[15px] leading-7 text-[#52657f] sm:text-base">
           Engagehubs Technologies Private Limited provides business technology and
@@ -164,7 +164,7 @@ const TermsAndConditions = () => {
         </p>
 
         <p className="mt-4 text-[15px] leading-7 text-[#52657f] sm:text-base">
-          Friday does not guarantee that AI-generated responses will always be:
+          Engage AI does not guarantee that AI-generated responses will always be:
         </p>
 
         <ul className="mt-4 space-y-2 pl-6 text-[15px] leading-7 text-[#52657f] sm:text-base">
@@ -231,7 +231,7 @@ const TermsAndConditions = () => {
         </p>
 
         <p className="mt-4 text-[15px] leading-7 text-[#52657f] sm:text-base">
-          Friday is not responsible for changes, outages, limitations,
+          Engage AI is not responsible for changes, outages, limitations,
           interruptions, or failures caused solely by third-party services.
         </p>
 
@@ -249,7 +249,7 @@ const TermsAndConditions = () => {
             or other individuals
           </li>
           <li className="relative pl-1 marker:text-[#0a84ff]">
-            Ensuring that information provided to Friday may lawfully be
+            Ensuring that information provided to Engage AI may lawfully be
             processed
           </li>
           <li className="relative pl-1 marker:text-[#0a84ff]">
@@ -261,9 +261,9 @@ const TermsAndConditions = () => {
         <h2 className="mt-10 border-l-[3px] border-[#0a84ff] pl-4 text-xl font-semibold tracking-[-0.01em] text-[#0b2748] sm:text-2xl">9. Intellectual Property</h2>
 
         <p className="mt-4 text-[15px] leading-7 text-[#52657f] sm:text-base">
-          Unless otherwise agreed in writing, all rights in the Friday website
+          Unless otherwise agreed in writing, all rights in the Engage AI website
           and its original content, branding, logos, designs, text, graphics,
-          software, interfaces, and related materials belong to Friday
+          software, interfaces, and related materials belong to Engage AI
           Innovation Private Limited or its licensors.
         </p>
 
@@ -278,11 +278,11 @@ const TermsAndConditions = () => {
 
         <p className="mt-4 text-[15px] leading-7 text-[#52657f] sm:text-base">
           Customers retain ownership of data and content that they lawfully
-          provide to Friday for the purpose of delivering Services.
+          provide to Engage AI for the purpose of delivering Services.
         </p>
 
         <p className="mt-4 text-[15px] leading-7 text-[#52657f] sm:text-base">
-          You grant Friday the limited rights necessary to host, process,
+          You grant Engage AI the limited rights necessary to host, process,
           transmit, store, and otherwise handle such data solely for providing
           the applicable Services and fulfilling contractual or legal
           obligations.
@@ -296,7 +296,7 @@ const TermsAndConditions = () => {
         <h2 className="mt-10 border-l-[3px] border-[#0a84ff] pl-4 text-xl font-semibold tracking-[-0.01em] text-[#0b2748] sm:text-2xl">11. Confidentiality</h2>
 
         <p className="mt-4 text-[15px] leading-7 text-[#52657f] sm:text-base">
-          Where Friday and a customer exchange confidential information, the
+          Where Engage AI and a customer exchange confidential information, the
           parties may be subject to confidentiality obligations under a
           separate agreement, such as a Non-Disclosure Agreement or service
           agreement.
@@ -345,7 +345,7 @@ const TermsAndConditions = () => {
         <h2 className="mt-10 border-l-[3px] border-[#0a84ff] pl-4 text-xl font-semibold tracking-[-0.01em] text-[#0b2748] sm:text-2xl">14. Limitation of Liability</h2>
 
         <p className="mt-4 text-[15px] leading-7 text-[#52657f] sm:text-base">
-          To the maximum extent permitted by applicable law, Friday
+          To the maximum extent permitted by applicable law, Engage AI
           Innovation Private Limited will not be liable for indirect,
           incidental, consequential, special, exemplary, or punitive damages
           arising from your use of the website or Services.
@@ -443,7 +443,7 @@ const TermsAndConditions = () => {
         <h2 className="mt-10 border-l-[3px] border-[#0a84ff] pl-4 text-xl font-semibold tracking-[-0.01em] text-[#0b2748] sm:text-2xl">19. Force Majeure</h2>
 
         <p className="mt-4 text-[15px] leading-7 text-[#52657f] sm:text-base">
-          Friday will not be responsible for failure or delay caused by events
+          Engage AI will not be responsible for failure or delay caused by events
           beyond our reasonable control, including natural disasters, war,
           terrorism, government action, internet failures, telecommunications
           failures, widespread outages, cyber incidents, or other extraordinary
@@ -484,7 +484,7 @@ const TermsAndConditions = () => {
         <p className="mt-4 text-[15px] leading-7 text-[#52657f] sm:text-base">
           If a dispute cannot be resolved amicably, the dispute may be subject
           to the dispute-resolution mechanism and jurisdiction specified in the
-          applicable agreement between Friday and the customer.
+          applicable agreement between Engage AI and the customer.
         </p>
 
         <p className="mt-4 text-[15px] leading-7 text-[#52657f] sm:text-base">
@@ -504,7 +504,7 @@ const TermsAndConditions = () => {
         <h2 className="mt-10 border-l-[3px] border-[#0a84ff] pl-4 text-xl font-semibold tracking-[-0.01em] text-[#0b2748] sm:text-2xl">24. Entire Agreement</h2>
 
         <p className="mt-4 text-[15px] leading-7 text-[#52657f] sm:text-base">
-          These Terms constitute the general terms governing use of the Friday
+          These Terms constitute the general terms governing use of the Engage AI
           website and Services.
         </p>
 
@@ -525,11 +525,11 @@ const TermsAndConditions = () => {
           <strong>Engagehubs Technologies Private Limited</strong>
           <br />
           Email:{" "}
-          <a className="font-semibold text-[#078bd3] underline decoration-[#b9ddf5] underline-offset-4 transition-colors hover:text-[#0a84ff]" href="mailto:hello@fridaycore.com">
-            hello@fridaycore.com
+          <a className="font-semibold text-[#078bd3] underline decoration-[#b9ddf5] underline-offset-4 transition-colors hover:text-[#0a84ff]" href="mailto:hello@engageai.co.in">
+            hello@engageai.co.in
           </a>
           <br />
-          Website: fridaycore.com
+          Website: engageai.co.in
           <br />
           Registered Office: India
         </p>

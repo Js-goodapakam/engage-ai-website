@@ -87,7 +87,7 @@ label: "AI",
 sub: "Intelligence",
 pos: "bottom-[6%] right-[6%]",
 depth: 24,
-to: "/friday-ai",
+to: "/ai-solutions",
 icon: AIIcon,
 },
 {
@@ -141,7 +141,7 @@ background:
     style={{
       animation: reducedMotion
         ? "none"
-        : "friday-orbit-spin 46s linear infinite",
+        : "engage-orbit-spin 46s linear infinite",
     }}
   />
 
@@ -150,27 +150,27 @@ background:
     style={{
       animation: reducedMotion
         ? "none"
-        : "friday-orbit-spin-reverse 60s linear infinite",
+        : "engage-orbit-spin-reverse 60s linear infinite",
     }}
   />
 
   {/* =====================================================
-      FRIDAY AI BOT
+      ENGAGE AI ASSISTANT
       ===================================================== */}
   <motion.div
-    id="friday-character-slot"
+    id="engage-character-slot"
     className="group/bot absolute inset-[18%] flex cursor-pointer items-center justify-center"
     initial={{ opacity: 0, scale: 0.92, y: 12 }}
     role="button"
     tabIndex={0}
-    aria-label="Open Friday AI chat"
+    aria-label="Open Engage AI AI chat"
     onClick={() => {
-      window.dispatchEvent(new CustomEvent("friday:open-chat"));
+      window.dispatchEvent(new CustomEvent("engage-ai:open-chat"));
     }}
     onKeyDown={(event) => {
       if (event.key === "Enter" || event.key === " ") {
         event.preventDefault();
-        window.dispatchEvent(new CustomEvent("friday:open-chat"));
+        window.dispatchEvent(new CustomEvent("engage-ai:open-chat"));
       }
     }}
     animate={{
@@ -201,7 +201,7 @@ background:
           },
     }}
   >
-    {/* Friday AI Message */}
+    {/* Engage AI Message */}
     <div
       className="
         pointer-events-none
@@ -230,7 +230,7 @@ background:
       "
     >
       <div className="font-medium">
-        Hi, I'm Friday! 👋
+        Hi, I'm your Engage AI assistant! 👋
       </div>
 
       <div className="mt-0.5 text-ink/55">
@@ -254,7 +254,7 @@ background:
       />
     </div>
 
-    {/* Friday Bot */}
+    {/* Engage AI assistant */}
     <div
       className="
         cursor-pointer
@@ -266,7 +266,7 @@ background:
     >
       <img
         src={aiBot}
-        alt="Friday AI Assistant"
+        alt="Engage AI Assistant"
         className="
           relative
           z-10
@@ -276,7 +276,7 @@ background:
           origin-bottom
           object-contain
           drop-shadow-[0_18px_30px_rgba(11,28,51,0.16)]
-          motion-safe:group-hover/bot:animate-[friday-bot-wave_0.9s_ease-in-out]
+          motion-safe:group-hover/bot:animate-[engage-bot-wave_0.9s_ease-in-out]
         "
       />
     </div>
@@ -295,7 +295,7 @@ background:
   ))}
 
   <style>{`
-    @keyframes friday-orbit-spin {
+    @keyframes engage-orbit-spin {
       from {
         transform: rotate(0deg);
       }
@@ -305,7 +305,7 @@ background:
       }
     }
 
-    @keyframes friday-orbit-spin-reverse {
+    @keyframes engage-orbit-spin-reverse {
       from {
         transform: rotate(0deg);
       }
@@ -315,7 +315,7 @@ background:
       }
     }
 
-    @keyframes friday-float {
+    @keyframes engage-float {
       0%, 100% {
         transform: translateY(0px);
       }
@@ -325,7 +325,7 @@ background:
       }
     }
 
-    @keyframes friday-bot-wave {
+    @keyframes engage-bot-wave {
       0% {
         transform: rotate(0deg) translateY(0);
       }
@@ -363,7 +363,7 @@ background:
       }
     }
 
-    @keyframes friday-automation-spin {
+    @keyframes engage-automation-spin {
       from {
         transform: rotate(0deg);
       }
@@ -373,7 +373,7 @@ background:
       }
     }
 
-    @keyframes friday-transformation-rotate {
+    @keyframes engage-transformation-rotate {
       from {
         transform: rotate(0deg);
       }
@@ -383,7 +383,7 @@ background:
       }
     }
 
-    @keyframes friday-ai-spark {
+    @keyframes engage-ai-spark {
       0% {
         transform: scale(1);
         filter: drop-shadow(0 0 0 rgba(7,139,211,0));
@@ -410,7 +410,7 @@ background:
       }
     }
 
-    @keyframes friday-paper-bird {
+    @keyframes engage-paper-bird {
       0% {
         opacity: 0;
         transform: translateX(-2px) translateY(2px) rotate(0deg) scale(0.7);
@@ -432,7 +432,7 @@ background:
       }
     }
 
-    @keyframes friday-crm-left {
+    @keyframes engage-crm-left {
       from {
         transform: translateX(0);
       }
@@ -442,7 +442,7 @@ background:
       }
     }
 
-    @keyframes friday-crm-right {
+    @keyframes engage-crm-right {
       from {
         transform: translateX(0);
       }
@@ -452,7 +452,7 @@ background:
       }
     }
 
-    @keyframes friday-seo-zoom {
+    @keyframes engage-seo-zoom {
       0% {
         transform: scale(1);
       }
@@ -561,7 +561,7 @@ ICON AREA
          ================================================= */}
       {card.label === "Transformation" ? (
         <div className="transition-transform duration-300 ease-out group-hover:scale-125">
-          <div className="motion-safe:group-hover:animate-[friday-transformation-rotate_0.8s_ease-in-out]">
+          <div className="motion-safe:group-hover:animate-[engage-transformation-rotate_0.8s_ease-in-out]">
             {card.icon}
           </div>
         </div>
@@ -589,7 +589,7 @@ ICON AREA
             strokeWidth="1.8"
             strokeLinecap="round"
             strokeLinejoin="round"
-            className="pointer-events-none absolute opacity-0 motion-safe:group-hover:animate-[friday-paper-bird_0.9s_ease-out_forwards]"
+            className="pointer-events-none absolute opacity-0 motion-safe:group-hover:animate-[engage-paper-bird_0.9s_ease-out_forwards]"
           >
             <path d="M3 11.5 21 3l-7.5 18-3.5-7-7-2.5Z" />
             <path d="m10 14 4-4" />
@@ -603,7 +603,7 @@ ICON AREA
          ================================================= */}
       {card.label === "AI" ? (
         <div className="transition-transform duration-300 ease-out group-hover:scale-125">
-          <div className="motion-safe:group-hover:animate-[friday-ai-spark_0.65s_ease-in-out]">
+          <div className="motion-safe:group-hover:animate-[engage-ai-spark_0.65s_ease-in-out]">
             {card.icon}
           </div>
         </div>
@@ -614,7 +614,7 @@ ICON AREA
          ================================================= */}
       {card.label === "SEO" ? (
         <div className="transition-transform duration-300 ease-out group-hover:scale-125">
-          <div className="motion-safe:group-hover:animate-[friday-seo-zoom_0.65s_ease-out]">
+          <div className="motion-safe:group-hover:animate-[engage-seo-zoom_0.65s_ease-out]">
             {card.icon}
           </div>
         </div>
@@ -625,7 +625,7 @@ ICON AREA
          ================================================= */}
       {card.label === "Automation" ? (
         <div className="transition-transform duration-300 ease-out group-hover:scale-125">
-          <div className="motion-safe:group-hover:animate-[friday-automation-spin_0.8s_ease-in-out]">
+          <div className="motion-safe:group-hover:animate-[engage-automation-spin_0.8s_ease-in-out]">
             {card.icon}
           </div>
         </div>
