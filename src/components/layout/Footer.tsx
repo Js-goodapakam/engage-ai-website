@@ -251,8 +251,11 @@ export default function Footer() {
             to="/"
             className="inline-flex items-center"
           >
-            <span className="rounded-xl bg-[#071a33] px-4 py-2.5 text-[25px] font-bold tracking-[-0.05em] text-white">
-              Engage <span className="text-[#22c1ff]">AI</span>
+            <span className="flex items-center gap-3">
+              <span className="flex h-14 w-14 items-center justify-center rounded-xl bg-[#071a33] p-2">
+                <img src="/engage-ai-mark.svg" alt="" className="h-full w-full object-contain" />
+              </span>
+              <span className="text-[25px] font-bold tracking-[-0.05em] text-[#071a33]">Engage <span className="text-[#078bd3]">AI</span></span>
             </span>
           </Link>
 
